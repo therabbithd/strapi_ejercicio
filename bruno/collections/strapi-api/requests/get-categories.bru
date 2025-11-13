@@ -1,0 +1,14 @@
+meta {
+  name: Get Categories
+  type: http
+  seq: 1
+}
+
+request {
+  method: GET
+  url: {{base_url}}/api/categories
+  headers {
+    Authorization: Bearer {{api_token}}
+  }
+}
+
